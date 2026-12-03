@@ -21,6 +21,7 @@ Steps
 Total time: about 5 minutes.
 
 Twist: Brushed on first, the olive oil seals the crumb to keep the marmalade glossy instead of soaking in; its fruity bite lifts the bitter orange, while warm sesame and flaky salt make jam toast crunch, sparkle, and taste far fancier than five minutes should allow.
+Cook's tip: Day-old bread toasts crisper, so yesterday's loaf is perfect here.
 """
 
 
